@@ -1,0 +1,284 @@
+Absolutely machi 😄 I’ll turn this into **clean, easy-to-revise notes** without all the extra images and repetition.
+
+# 📘 Understanding Binary — Quick Notes
+
+## 1. What is Binary?
+
+* **Binary** is a number system that uses only **0 and 1**.
+* Computers understand and process information using binary.
+* `0` → OFF
+* `1` → ON
+
+Example:
+
+`1011₂`
+
+---
+
+## 2. Number System
+
+A **number system** is a method used to represent numbers.
+
+Common number systems:
+
+| Number System | Base | Digits |
+| ------------- | ---: | ------ |
+| Decimal       |   10 | 0–9    |
+| Binary        |    2 | 0–1    |
+
+---
+
+## 3. Decimal Notation
+
+Decimal has **base 10** because it uses 10 digits:
+
+`0 1 2 3 4 5 6 7 8 9`
+
+Example:
+
+`4175`
+
+= `4 × 10³ + 1 × 10² + 7 × 10¹ + 5 × 10⁰`
+
+= `4000 + 100 + 70 + 5`
+
+= **4175**
+
+---
+
+## 4. Binary Notation
+
+Binary has **base 2** because it uses only:
+
+`0, 1`
+
+Example:
+
+`1101₂`
+
+= `1 × 2³ + 1 × 2² + 0 × 2¹ + 1 × 2⁰`
+
+= `8 + 4 + 0 + 1`
+
+= **13₁₀**
+
+So:
+
+**`1101₂ = 13₁₀`**
+
+---
+
+## 5. Decimal → Binary
+
+To convert a decimal number to binary:
+
+1. Divide the number by `2`.
+2. Record the remainder.
+3. Continue dividing by `2`.
+4. Read the remainders **from bottom to top**.
+
+Example:
+
+`13 → 1101₂`
+
+Because:
+
+`13 ÷ 2 = 6 remainder 1`
+`6 ÷ 2 = 3 remainder 0`
+`3 ÷ 2 = 1 remainder 1`
+`1 ÷ 2 = 0 remainder 1`
+
+Read upward:
+
+**`1101`**
+
+---
+
+## 6. Binary Representation in Computers
+
+Computers store different types of information using binary:
+
+* 🔢 Numbers
+* 📝 Text
+* 🖼️ Images
+* 🎵 Audio
+* 🎥 Videos
+
+Everything is ultimately represented using **0s and 1s**.
+
+Different types of information require different amounts of storage.
+
+---
+
+## 7. Bits
+
+A **bit** is the smallest unit of data.
+
+A bit can contain only:
+
+`0` or `1`
+
+### 4 Bits
+
+With 4 bits:
+
+`2⁴ = 16`
+
+So, **16 different combinations** are possible.
+
+For unsigned numbers, the range is:
+
+**0 to 15**
+
+Because:
+
+`2⁴ - 1 = 15`
+
+---
+
+## 8. n-Bit Binary Number
+
+For `n` bits:
+
+### Number of combinations
+
+**`2ⁿ`**
+
+### Range of unsigned numbers
+
+**`0 to 2ⁿ - 1`**
+
+Example: `8 bits`
+
+`2⁸ = 256`
+
+Therefore:
+
+**Range = 0 to 255**
+
+---
+
+## 9. Negative Numbers
+
+Computers also need to represent negative numbers.
+
+One basic approach is to use a **sign bit**:
+
+* `0` → Positive
+* `1` → Negative
+
+The exact representation of negative numbers depends on the representation system used. Modern computers commonly use **two's complement**.
+
+---
+
+## 10. Representing Images
+
+An image is made up of tiny units called **pixels**.
+
+* Pixel = smallest unit of an image.
+* Each pixel has a particular colour.
+* The colour information is stored digitally using binary.
+
+More pixels generally means more information to store.
+
+---
+
+## 11. Representing Colours — RGB
+
+A common colour model is **RGB**:
+
+* **R** → Red
+* **G** → Green
+* **B** → Blue
+
+Each colour channel has an intensity value.
+
+For example:
+
+`RGB(255, 0, 0)` → Red
+
+These numerical values are ultimately stored in binary.
+
+---
+
+## 12. Representing Text
+
+Computers cannot directly understand letters like:
+
+`A B C`
+
+Instead, each character is assigned a numerical value.
+
+That number is then represented using binary.
+
+Example:
+
+`A → 65` in ASCII
+
+---
+
+## 13. ASCII
+
+**ASCII** = American Standard Code for Information Interchange.
+
+ASCII represents:
+
+* English letters
+* Numbers
+* Punctuation
+* Special characters
+
+Traditional ASCII uses **7 bits**, giving:
+
+`2⁷ = 128` possible characters.
+
+> ⚠️ Your original note says ASCII requires one byte and represents 256 things. More precisely, **standard ASCII is 7-bit (128 characters)**. An 8-bit character encoding often called "extended ASCII" can represent up to 256 values, but there isn't one single universal extended-ASCII standard.
+
+---
+
+## 14. Unicode
+
+ASCII cannot represent characters from every language.
+
+**Unicode** was created to represent characters from many languages and writing systems.
+
+Examples include:
+
+* English → `A`
+* Tamil → `அ`
+* Arabic → `م`
+* Chinese → `中`
+
+---
+
+## 15. UTF-8
+
+**UTF-8** is a popular Unicode encoding.
+
+Important points:
+
+* It is **variable-length**.
+* A character can use **1 to 4 bytes** in UTF-8.
+* ASCII characters keep the same byte values in UTF-8.
+* It can represent over **1.1 million Unicode code points**.
+
+---
+
+# 🧠 Super Important Formula Sheet
+
+| Concept              | Formula / Fact            |
+| -------------------- | ------------------------- |
+| Binary base          | `2`                       |
+| Decimal base         | `10`                      |
+| 1 bit                | `0` or `1`                |
+| n-bit combinations   | `2ⁿ`                      |
+| n-bit unsigned range | `0 to 2ⁿ - 1`             |
+| 4-bit range          | `0 to 15`                 |
+| 8-bit range          | `0 to 255`                |
+| 1 byte               | `8 bits`                  |
+| Standard ASCII       | `7 bits / 128 characters` |
+| UTF-8                | `1–4 bytes per character` |
+
+### 🔥 One-line memory trick
+
+**Binary → 0 & 1 → Bits → `2ⁿ` combinations → Numbers/Text/Images → Everything becomes binary.**
