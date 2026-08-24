@@ -1,0 +1,485 @@
+# 💻 Computer Hardware — Quick Notes
+
+## 1. What is Computer Hardware?
+
+**Computer hardware** = the **physical parts** of a computer that we can see and touch.
+
+Hardware can be divided into:
+
+* **Internal Components** → Inside the computer case
+* **External Components / Peripherals** → Connected from outside
+
+---
+
+# 2. Internal Components
+
+Common internal hardware:
+
+* 🧩 Motherboard
+* 🧠 CPU / Processor
+* 💾 RAM
+* 🎮 Graphics Card (GPU)
+* 🌬️ Fans
+* 💽 Hard Disk / SSD
+
+---
+
+# 3. External Components
+
+External hardware is usually connected to provide **input, output, storage, or other functionality**.
+
+Examples:
+
+* ⌨️ Keyboard
+* 🖱️ Mouse
+* 🖥️ Monitor
+* 🔊 Speakers
+* 💾 USB Drive
+* 📷 Webcam
+
+---
+
+# 4. Ports & Connectors
+
+**Ports** allow different hardware devices to connect to a computer.
+
+### Video Ports
+
+* VGA
+* DVI
+
+### Audio + Video Ports
+
+* HDMI
+* DisplayPort
+
+### USB
+
+**USB = Universal Serial Bus**
+
+USB is designed to standardize connections for many peripheral devices.
+
+USB can support:
+
+* Data transfer
+* Power
+* Audio
+* Video
+
+### USB Type-C
+
+USB Type-C is widely used in modern devices and can support:
+
+* 🔋 Charging
+* 📁 Data transfer
+* 🎧 Audio
+* 🖥️ Video output
+
+---
+
+# 5. Motherboard
+
+The **motherboard** is the main communication and connectivity board of a computer.
+
+It connects components such as:
+
+* CPU
+* RAM
+* Storage
+* GPU
+* Other hardware
+
+### Easy way to remember:
+
+**Motherboard = Communication backbone of the computer**
+
+---
+
+# 6. CPU
+
+**CPU = Central Processing Unit**
+
+The CPU is responsible for processing instructions from programs.
+
+It performs a huge number of small operations every second.
+
+Example instructions:
+
+* Add two numbers
+* Load data from memory
+* Store data in memory
+
+Programs are broken down into many small instructions that the CPU executes.
+
+---
+
+# 7. CPU Instruction Set
+
+The CPU works with a specific set of instructions called an **Instruction Set**.
+
+Examples:
+
+```text
+ADD
+LOAD
+STORE
+```
+
+The CPU ultimately works with machine-level instructions represented in binary.
+
+---
+
+# 8. CPU Clock Speed
+
+**Clock speed** indicates how quickly the CPU's clock cycles run.
+
+It is commonly measured in:
+
+**GHz (Gigahertz)**
+
+`1 GHz = 1 billion cycles per second`
+
+⚠️ **Important:** Clock speed does **not** literally mean "1 billion instructions per second." An instruction can take multiple cycles, and modern CPUs can execute multiple instructions per cycle. So GHz alone doesn't determine overall CPU performance.
+
+### Remember:
+
+**Higher clock speed ≠ automatically faster CPU**
+
+Other factors include:
+
+* Number of cores
+* CPU architecture
+* Cache
+* Instructions per cycle
+* Workload
+
+---
+
+# 9. CPU Cores
+
+A **CPU core** is an individual processing unit inside a CPU.
+
+Modern CPUs can have multiple cores.
+
+Example:
+
+**8-core CPU → 8 processing cores**
+
+Multiple cores allow the CPU to work on multiple tasks in parallel.
+
+### Example
+
+```text
+Single Core
+     ↓
+   Task 1
+
+8 Cores
+     ↓
+Task 1 | Task 2 | Task 3 | ... | Task 8
+```
+
+---
+
+# 10. Hard Drive / Storage
+
+A hard drive provides **non-volatile storage**.
+
+Non-volatile means:
+
+> Data remains stored even when the computer is turned off.
+
+Two common types:
+
+### HDD
+
+**Hard Disk Drive**
+
+* Uses mechanical components
+* Generally slower
+* Usually cheaper per GB
+
+### SSD
+
+**Solid-State Drive**
+
+* Uses flash memory
+* Much faster than HDDs
+* No moving mechanical parts
+
+⚠️ The exact speed difference depends on the specific HDD and SSD, so saying "SSD is exactly 25× faster" isn't universally true.
+
+---
+
+# 11. RAM
+
+**RAM = Random Access Memory**
+
+RAM is temporary working memory used by running programs.
+
+RAM is:
+
+* **Volatile**
+* Fast
+* More expensive per GB than typical storage
+* Measured in GB
+
+### Volatile means:
+
+When power is turned off:
+
+**Data in RAM → Lost**
+
+Example:
+
+```text
+Computer ON
+   ↓
+RAM contains active program data
+   ↓
+Computer OFF
+   ↓
+RAM data disappears
+```
+
+---
+
+# 12. RAM vs Hard Drive
+
+| RAM                       | Hard Drive / SSD             |
+| ------------------------- | ---------------------------- |
+| Volatile                  | Non-volatile                 |
+| Faster                    | Slower than RAM              |
+| Used for active data      | Used for permanent storage   |
+| More expensive per GB     | Cheaper per GB               |
+| Data lost after power off | Data remains after power off |
+
+---
+
+# 13. Registers
+
+**Registers** are very small and extremely fast storage locations inside/very close to the CPU.
+
+They hold data and instructions that the CPU needs immediately.
+
+### Characteristics
+
+* Extremely fast
+* Very small capacity
+* Expensive
+* Located within the CPU
+* Used during CPU operations
+
+### Simple hierarchy
+
+```text
+Registers
+    ↓
+   RAM
+    ↓
+ SSD / HDD
+```
+
+As we move downward:
+
+**Capacity generally increases, but access speed generally decreases.**
+
+---
+
+# 14. Memory Speed Comparison
+
+Approximate values from your course material:
+
+| Storage     | Approx. Access Time | Approx. Transfer Speed |
+| ----------- | ------------------: | ---------------------: |
+| Registers   |              < 2 ns |              ~100 GB/s |
+| RAM         |             ~100 ns |               ~10 GB/s |
+| HDD/Storage |       ~milliseconds |             ~1000 MB/s |
+
+⚠️ These are **rough illustrative values**, not universal specifications. Actual performance varies significantly by hardware.
+
+---
+
+# 15. How Running Applications Work
+
+Suppose you open a game:
+
+```text
+SSD / HDD
+   ↓
+Program is loaded
+   ↓
+RAM
+   ↓
+Frequently needed data
+   ↓
+CPU Registers
+   ↓
+CPU processes it
+```
+
+### Why RAM matters?
+
+If RAM is insufficient:
+
+* Fewer programs can stay in active memory.
+* The system may rely more heavily on storage.
+* Performance can become slower.
+
+---
+
+# 16. 32-bit vs 64-bit
+
+### 32-bit
+
+A 32-bit processor works with 32-bit registers/addressing capabilities.
+
+A common simplified theoretical address space is:
+
+`2³² = 4,294,967,296`
+
+≈ **4 GB**
+
+A 32-bit operating system typically cannot use all of 4 GB RAM because some address space is reserved for hardware.
+
+### 64-bit
+
+A 64-bit processor uses 64-bit registers and supports a vastly larger address space.
+
+`2⁶⁴`
+
+is an extremely large number.
+
+### Easy memory trick:
+
+**32-bit → smaller address space**
+
+**64-bit → much larger address space**
+
+---
+
+# 17. Graphics Card — GPU
+
+**GPU = Graphics Processing Unit**
+
+A GPU is a specialized processor designed to perform certain operations efficiently, especially highly parallel workloads.
+
+Used for:
+
+* 🎮 Gaming
+* 🖼️ 3D rendering
+* 🤖 Deep learning
+* 🎬 Video processing
+
+---
+
+# 18. CPU vs GPU
+
+| CPU                                   | GPU                                            |
+| ------------------------------------- | ---------------------------------------------- |
+| General-purpose processor             | Specialized parallel processor                 |
+| Relatively few powerful cores         | Many smaller processing units                  |
+| Good for varied tasks                 | Excellent for highly parallel tasks            |
+| Handles complex sequential logic well | Handles many similar operations simultaneously |
+
+### Example
+
+Imagine calculating something for 1,000 pixels.
+
+**CPU:**
+
+```text
+Pixel 1 → Pixel 2 → Pixel 3 → ...
+```
+
+**GPU:**
+
+```text
+Pixel 1  Pixel 2  Pixel 3  Pixel 4
+   ↓        ↓        ↓        ↓
+Parallel processing
+```
+
+---
+
+# 19. BIOS
+
+**BIOS = Basic Input/Output System**
+
+BIOS is firmware that helps initialize hardware when the computer starts.
+
+Basic startup process:
+
+```text
+Power ON
+   ↓
+BIOS/firmware starts
+   ↓
+Hardware initialization/checks
+   ↓
+Boot device selected
+   ↓
+Operating System starts
+```
+
+Older systems may use **beep codes** to indicate certain hardware problems.
+
+---
+
+# 20. UEFI
+
+**UEFI = Unified Extensible Firmware Interface**
+
+UEFI is the modern firmware interface that replaced traditional BIOS in many systems.
+
+Advantages/features include:
+
+* Faster boot capabilities
+* Support for modern hardware
+* Secure Boot
+* Modern firmware interface
+
+### BIOS vs UEFI
+
+| BIOS                               | UEFI                          |
+| ---------------------------------- | ----------------------------- |
+| Older firmware standard            | Modern firmware standard      |
+| Limited compared with UEFI         | More advanced                 |
+| Traditional boot process           | Supports modern boot features |
+| Less flexible                      | More flexible                 |
+| No Secure Boot in traditional BIOS | Supports Secure Boot          |
+
+---
+
+# 🧠 Complete Hardware Flow
+
+This is the **most important picture to remember**:
+
+```text
+             COMPUTER
+                 │
+        ┌────────┴────────┐
+        │                 │
+   Motherboard       External Devices
+        │                 │
+   ┌────┼────┐       ┌────┼─────┐
+   │    │    │       │    │     │
+  CPU  RAM  GPU   Keyboard Mouse Monitor
+   │
+Registers
+   │
+   ↓
+Processes Instructions
+```
+
+### 🚀 Super Quick Revision
+
+**Motherboard** → Connects components
+**CPU** → Processes instructions
+**RAM** → Temporary working memory
+**SSD/HDD** → Permanent storage
+**Registers** → Tiny, ultra-fast CPU storage
+**GPU** → Parallel graphics/specialized processing
+**Ports** → Connect external devices
+**BIOS/UEFI** → Initializes hardware and starts the boot process
+**32-bit/64-bit** → Determines processor word/addressing capabilities and affects supported memory/address space
